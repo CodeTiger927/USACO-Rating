@@ -1,5 +1,5 @@
-function writeRecord(name,value) {
-    window.localStorage.setItem(name,value);
+function writeRecord(name, value) {
+    window.localStorage.setItem(name, value);
 }
 
 function readRecord(name) {
